@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page">
+        <div class="theme-buttons">
+            <button onclick="setLight()">☀ Light</button>
+            <button onclick="setDark()">🌙 Dark</button>
+        </div>
+
+        <div class="card">
+            <div class="profile-content">
+                <img src="dark.jpg" alt="Profile photo" class="profile-image dark-image">
+                <img src="light.jpg" alt="Profile photo" class="profile-image light-image">
+
+                <h1>Amrita Pal</h1>
+                <p class="bio">
+                    BSc IT student passionate about technology, web development
+                    and learning new things. Currently exploring
+                    <a href="https://developer.mozilla.org/" target="_blank">web development</a>
+                    and creative design.
+                </p>
+
+                <a class="contact-button" href="mailto:amrita@example.com">
+                    <img src="icons/email.png" alt="" class="button-icon">
+                    Get in touch
+                </a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
+                    <img src="icons/instagram.png" alt="Instagram">
+                </a>
+                <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn">
+                    <img src="icons/linkedin.png" alt="LinkedIn">
+                </a>
+                <a href="https://github.com/" target="_blank" aria-label="GitHub">
+                    <img src="icons/github.png" alt="GitHub">
+                </a>
+                <a href="https://www.google.com/" target="_blank" aria-label="Website">
+                    <img src="icons/website.png" alt="Website">
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
